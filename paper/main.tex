@@ -218,7 +218,7 @@ Conditioning on $Z_\ell$ gives $\EE Z_{\ell+1}^2=\mu^2\EE Z_\ell^2+\sigma^2\mu^\
 \[
 \frac{\EE Z_\ell^2}{\mu^{2\ell}}=1+\frac{\sigma^2}{\mu(\mu-1)}\bigl(1-\mu^{-\ell}\bigr)\le\frac1{4s_0}.
 \]
-The Paley--Zygmund inequality $\PP(Z\ge\EE Z/2)\ge(\EE Z)^2/(4\EE Z^2)$ (see~\cite[Section~5.1]{LP16}) gives the claim.
+The Paley--Zygmund inequality $\PP(Z\ge\EE Z/2)\ge(\EE Z)^2/(4\EE Z^2)$ (see~\cite[Section~5.5]{LP16}) gives the claim.
 \end{proof}
 
 \begin{proof}[Proof of Proposition~\ref{prop:lower}]
@@ -352,7 +352,7 @@ graph, $K_{s,s^3}$, the star with and without a clique, the random graph $G(n,6/
 degree about $n^{0.6}2^{-i}$, $i=0,1,2,3$ (all with $\varepsilon=0.2$), and the graphs of Section~\ref{sec:lower}
 with $k=12$ and $b=16$, with and without blocks of size $2^h$ (with $\varepsilon=0.1$). Least-squares slopes of the
 logarithm of the median of $L_1$ against $\log n$ over the tested sizes are $0.17$ and $0.20$ for the two near-regular
-families, $0.18$ for the random graph with added vertices, $0.48$ for $K_{s,s^3}$, $0.49$ for the star and $0.27$ for
+families, $0.18$ for the random graph with added vertices, $0.48$ for $K_{s,s^3}$, $0.49$ for the star, $0.52$ for the star with a clique and $0.27$ for
 the balanced complete bipartite graph, whose components are logarithmic by Proposition~\ref{prop:strict}. These slopes
 are descriptive: the tested heights are small, and the data do not distinguish a small power from slow polylogarithmic
 growth. The computations use NumPy~\cite{NumPy} and
