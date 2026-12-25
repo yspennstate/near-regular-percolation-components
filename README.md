@@ -1,5 +1,7 @@
 # Polynomial components in spectrally subcritical percolation on near-regular graphs
 
+Zenodo: [doi:10.5281/zenodo.24193274](https://doi.org/10.5281/zenodo.24193274) (all versions).
+
 Yitzchak Shmalo
 
 Keep each edge of a finite graph G with probability p = (1 - eps)/lambda, where lambda is the spectral radius and
